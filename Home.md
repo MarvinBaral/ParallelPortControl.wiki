@@ -1,4 +1,4 @@
-# Photot-Gallery of Board:
+# Photo-Gallery of Board:
 ![](https://www.marvinbaral.de/image/jpeg/Uploads/ParallelPort/1.jpg)
 ![](https://www.marvinbaral.de/image/jpeg/Uploads/ParallelPort/2.jpg)
 ![](https://www.marvinbaral.de/image/jpeg/Uploads/ParallelPort/3.jpg)
